@@ -1,0 +1,20 @@
+﻿@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Ortalama Araç Fiyatı";
+}
+
+<div class="container py-4">
+    
+
+    <div class="row">
+        <div class="col-lg-5">
+            @await Html.PartialAsync("_FilterForm")
+        </div>
+
+        <div class="col-lg-7">
+            @await Html.PartialAsync("_ResultCard")
+        </div>
+    </div>
+
+    
+</div>
